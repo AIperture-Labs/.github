@@ -9,12 +9,6 @@ Mostly one human and a lot of validation layers.
 - **[project-aether](https://github.com/AIperture-Labs/project-aether)**: notes, code examples and best practices from learning Vulkan the hard way.
 - **[tutorial-how-to-vulkan](https://github.com/AIperture-Labs/tutorial-how-to-vulkan)**: working through Sascha Willems' *How to Vulkan*, one triangle at a time.
 
-### 🗺️ Roadmap
-
-<p align="center"><img src="https://raw.githubusercontent.com/AIperture-Labs/.github/main/profile/roadmap.svg" alt="AIperture Labs roadmap" width="100%"></p>
-
-<sub>Generated daily from the repositories' milestones · [global plan](https://github.com/AIperture-Labs/.github/blob/main/PLAN.md)</sub>
-
 ### 🧰 Toolbox
 
 C++23 · Vulkan · CMake · just · RenderDoc · Tracy
